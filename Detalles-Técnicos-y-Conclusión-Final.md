@@ -1,108 +1,115 @@
-#  Proyecto Laboralink – Documentación Final
+# Detalles Técnicos y Conclusión Final
 
-##  Descripción General
-**Laboralink** es una plataforma desarrollada en **Java** que busca conectar empleadores con profesionales de diferentes áreas, facilitando la creación de redes laborales, publicación de vacantes, intercambio de información profesional y promoción del talento local.  
-Su objetivo principal es fortalecer la empleabilidad mediante el uso de herramientas tecnológicas modernas, accesibles y seguras.
+## Descripción General
 
----
+**MediCitas** es una aplicación desarrollada en **Java** que permite la **gestión de citas médicas** de forma ágil, segura y organizada, facilitando la comunicación entre **pacientes, médicos y administradores del sistema**.  
+El objetivo principal del proyecto es **optimizar el proceso de agendamiento, consulta y cancelación de citas**, brindando una plataforma confiable que mejora la eficiencia de los servicios médicos.
 
-##  Arquitectura del Sistema
-El sistema está basado en una **arquitectura multicapa (MVC)** que separa las responsabilidades en:
-- **Modelo:** Contiene las clases de negocio y la lógica de datos.
-- **Vista:** Interfaz gráfica amigable e intuitiva para los usuarios.
-- **Controlador:** Gestiona la interacción entre el modelo y la vista.
-
-Esta estructura garantiza **mantenibilidad, escalabilidad y reutilización del código.**
+La aplicación busca integrar tecnologías modernas, una arquitectura escalable y un diseño orientado a objetos que permita su fácil mantenimiento y evolución.
 
 ---
 
-##  Tecnologías y Frameworks Utilizados
+## Arquitectura del Sistema
+
+El sistema **MediCitas** está basado en una **arquitectura multicapa (MVC)**, lo que garantiza una clara separación de responsabilidades:
+
+- **Modelo (Model):** Contiene las clases de negocio y la lógica principal del sistema.  
+- **Vista (View):** Proporciona la interfaz de usuario para pacientes, médicos y administradores.  
+- **Controlador (Controller):** Coordina las interacciones entre las vistas y el modelo, gestionando el flujo de datos.  
+
+Esta estructura permite mantener un código limpio, escalable y reutilizable, ideal para futuras actualizaciones e integraciones.
+
+---
+
+## Tecnologías y Frameworks Utilizados
 
 | Componente | Herramienta / Framework | Descripción |
-|-------------|------------------------|--------------|
-| Lenguaje principal | **Java 17+** | Lenguaje orientado a objetos para el backend y la lógica principal del sistema. |
-| Framework Backend | **Spring Boot** | Facilita la creación de APIs REST y la gestión de dependencias. |
-| Framework Frontend | **JavaFX** | Permite el desarrollo de una interfaz gráfica moderna y fluida. |
-| Base de datos | **MySQL** | Sistema de gestión de bases de datos relacional para el almacenamiento de información. |
-| ORM | **Hibernate (JPA)** | Simplifica el mapeo objeto-relacional entre las clases Java y las tablas SQL. |
-| API | **RESTful API** | Interfaz para la comunicación entre el backend y la capa de presentación. |
-| Control de versiones | **Git / GitHub** | Gestión de versiones y trabajo colaborativo en el proyecto. |
+|-------------|--------------------------|--------------|
+| **Lenguaje principal** | Java 17+ | Lenguaje orientado a objetos utilizado para la lógica del sistema. |
+| **Framework Backend** | Spring Boot | Facilita la creación de servicios REST y la gestión de dependencias. |
+| **Framework Frontend** | JavaFX | Implementa una interfaz visual moderna e intuitiva para el usuario. |
+| **Base de datos** | MongoDB | Almacena la información de usuarios, médicos, pacientes y citas. |
+| **ORM / Conexión** | Spring Data MongoDB | Permite mapear clases Java con documentos de MongoDB. |
+| **API REST** | Spring Boot (RESTful) | Comunicación entre el backend y la interfaz de usuario. |
+| **Control de versiones** | Git / GitHub | Gestión colaborativa del código, documentación y control de versiones. |
 
 ---
 
-##  Base de Datos
+## Base de Datos
 
-La base de datos de **Laboralink** está diseñada para optimizar las relaciones entre usuarios, publicaciones, ofertas laborales y conexiones profesionales.  
-Incluye las siguientes tablas principales:
+El sistema **MediCitas** utiliza una base de datos **NoSQL (MongoDB)** para garantizar flexibilidad y escalabilidad.  
+Las principales colecciones definidas en el sistema son:
 
-- **Usuarios:** Datos personales, roles, credenciales.
-- **Publicaciones:** Contenido generado por los usuarios (texto, imágenes, artículos).
-- **Conexiones:** Enlaces entre profesionales, solicitudes y aprobaciones.
-- **Ofertas Laborales:** Información sobre vacantes, empresas y postulaciones.
-- **Mensajes:** Comunicación interna entre usuarios.
+- **Usuarios:** Información básica, roles y credenciales de acceso.  
+- **Pacientes:** Datos personales, historial médico y citas asociadas.  
+- **Médicos:** Especialidad, horario y disponibilidad.  
+- **Citas:** Información de fecha, hora, estado y participante.  
+- **Notificaciones:** Alertas automáticas generadas por el sistema.  
 
-Se utiliza **MySQL Workbench** para el modelado y gestión de la base de datos.
-
----
-
-##  Integraciones y APIs
-
-El sistema integra múltiples servicios mediante **RESTful APIs**, entre los que se destacan:
-- API para autenticación y autorización con **Spring Security**.
-- API de notificaciones (correo electrónico y alertas dentro de la app).
-- API para manejo de archivos multimedia (imágenes y documentos PDF).
-- Posible integración futura con **LinkedIn API** para sincronizar perfiles profesionales.
+El modelado se realizó en **MongoDB Compass**, garantizando integridad en la información y eficiencia en las consultas.
 
 ---
 
-##  Funcionalidades Clave
-- Registro e inicio de sesión seguro.
-- Creación de perfiles laborales personalizados.
-- Publicación de contenido (texto, artículos, imágenes y videos).
-- Sistema de búsqueda avanzada de empleos y profesionales.
-- Feed de noticias actualizado.
-- Chat y mensajería interna.
-- Sistema de recomendaciones laborales mediante filtros inteligentes.
+## Integraciones y APIs
+
+**MediCitas** expone y consume servicios mediante **APIs RESTful**, con las siguientes integraciones principales:
+
+- API de **autenticación y autorización** (Spring Security).  
+- API para **gestión de citas y notificaciones automáticas**.  
+- API para **consulta y actualización de disponibilidad médica**.  
+- API de **correo electrónico** para recordatorios de cita.  
+
+Estas integraciones aseguran una comunicación fluida entre las capas del sistema y los distintos módulos.
 
 ---
 
-##  Recomendaciones Técnicas
-- Usar **Spring Boot** para desplegar el backend y exponer endpoints REST.
-- Mantener la conexión con **MySQL** mediante **JPA/Hibernate**.
-- Implementar controladores con anotaciones como `@Controller`, `@RestController` y `@RequestMapping`.
-- Seguir buenas prácticas de arquitectura limpia (Clean Architecture).
-- Implementar pruebas unitarias con **JUnit** y **Mockito**.
+## Funcionalidades Clave
+
+- Registro e inicio de sesión de usuarios (pacientes y médicos).  
+- Creación, consulta, modificación y cancelación de citas médicas.  
+- Gestión de horarios y disponibilidad de los médicos.  
+- Historial de citas médicas.  
+- Notificaciones automáticas por correo o sistema.  
+- Interfaz intuitiva y adaptable a distintos perfiles de usuario.  
 
 ---
 
-##  Frameworks y Librerías Complementarias
+## Recomendaciones Técnicas
 
-- **Lombok:** para reducir el código repetitivo (`@Getter`, `@Setter`, etc.).
-- **Maven:** para la gestión de dependencias del proyecto.
-- **Thymeleaf o FXML:** para el manejo de vistas dinámicas.
-- **Postman:** para las pruebas de las APIs.
-
----
-
-##  Conclusión Final
-**Laboralink** representa una solución tecnológica integral para el ámbito laboral, promoviendo la interacción profesional y la empleabilidad mediante un entorno digital colaborativo.  
-Su estructura modular, el uso de tecnologías modernas y la orientación a la escalabilidad lo convierten en un proyecto con potencial para evolucionar a una red laboral sólida y expandible a futuro.
+- Mantener las buenas prácticas de arquitectura limpia (Clean Architecture).  
+- Usar `@Controller`, `@RestController` y `@RequestMapping` para estructurar el backend.  
+- Implementar seguridad con **Spring Security**.  
+- Realizar pruebas unitarias con **JUnit** y **Mockito**.  
+- Documentar endpoints con **Swagger** o **Postman**.  
+- Usar **Docker** para posibles despliegues en entornos locales o nube.
 
 ---
 
-##  Autores y Colaboradores
-- **Equipo de Desarrollo:** Ingeniería de Software – Campus Pasto  
-- **Lenguaje principal:** Java  
-- **Versión del Proyecto:** 1.0  
-- **Fecha de Finalización:** Octubre 2025  
+## Frameworks y Librerías Complementarias
+
+- **Lombok:** Simplifica el código eliminando métodos repetitivos (`@Getter`, `@Setter`, etc.).  
+- **Maven:** Manejo eficiente de dependencias.  
+- **Spring Data:** Interacción con MongoDB mediante repositorios.  
+- **Postman:** Pruebas de APIs REST.  
+- **Visual Paradigm:** Creación de diagramas UML y documentación visual.
 
 ---
 
-#  Documentación Complementaria
+## Conclusión Final
 
-- [Manual de Usuario](#)
-- [Guía de Instalación y Configuración](#)
-- [Endpoints API REST](#)
-- [Modelo Entidad-Relación](#)
-- [Casos de Uso y Diagramas UML](#)
-- [Requisitos Funcionales y No Funcionales](#)
+El desarrollo de **MediCitas** representa una solución tecnológica moderna para la gestión de citas médicas, integrando principios de diseño orientado a objetos, herencia, polimorfismo y arquitectura multicapa.  
+Gracias al uso de **Java, Spring Boot y MongoDB**, el sistema logra una excelente combinación entre robustez, flexibilidad y escalabilidad.  
+
+Además, su diseño modular y su documentación en GitHub facilitan el mantenimiento, la colaboración en equipo y la futura expansión del sistema hacia nuevas funcionalidades, como recordatorios por SMS o integración con sistemas hospitalarios externos.
+
+---
+
+## Autores y Colaboradores
+
+**Proyecto desarrollado por:**  
+Equipo de Ingeniería de Software – *Universidad Cooperativa de Colombia*  
+**Desarrollador principal:** Oskar Ortiz  
+**Campus:** Pasto  
+**Versión:** 1.0  
+**Fecha de finalización:** Octubre de 2025
+
