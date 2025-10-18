@@ -19,8 +19,9 @@ Representa las interacciones entre los usuarios del sistema (paciente, médico y
 - Iniciar sesión  
 - Agendar cita  
 - Cancelar cita  
-- Consultar historial  
-- Gestionar disponibilidad  
+- Consultar historial de citas 
+- Gestionar disponibilidad de médicos
+- Actualizar perfil de usuario    
 - Notificaciones automáticas  
 
 *(Este diagrama debe crearse y adjuntarse en Visual Paradigm y luego subir la imagen al repositorio en la carpeta `/diagramas`.)*
