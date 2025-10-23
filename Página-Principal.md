@@ -31,10 +31,13 @@ El sistema abarca las siguientes funcionalidades:
 
 ## Tecnologías Propuestas
 - **Frontend:** HTML, CSS, JavaScript  
-- **Backend:** Python (Django Framework)  
-- **Base de datos:** PostgreSQL o SQLite  
-- **Control de versiones:** GitHub  
+- **Backend:** Java 17 (Spring Boot Framework)  
+- **Dependencias** Maven
+- **Servidor embebido** Tomcat
+- **Base de datos:** MongoDB, NoSQL 
+- **Control de versiones:** Git, GitHub  
 - **Herramientas de modelado:** Visual Paradigm, Draw.io  
+- **Entorno de Desarrollo** Visual Studio Code, Terminal Bash
 
 ---
 
