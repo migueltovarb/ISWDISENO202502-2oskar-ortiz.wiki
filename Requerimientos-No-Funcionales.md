@@ -29,6 +29,5 @@ La base de datos debe tener copias de seguridad automáticas diarias.
 ## RNF09 – Accesibilidad
 El sistema debe cumplir con estándares de accesibilidad (WCAG 2.1), permitiendo su uso a personas con discapacidad visual o motora.
 
-## RNF10 – Escalabilidad en servidores
-El sistema debe poder desplegarse en entornos en la nube que permitan escalar vertical u horizontalmente según la demanda.
+
 
