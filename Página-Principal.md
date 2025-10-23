@@ -46,7 +46,7 @@ El sistema abarca las siguientes funcionalidades:
 2. [Requerimientos no funcionales](Requerimientos-no-funcionales)  
 3. [Diagramas](Diagramas)  
 4. [Casos de uso](Casos-de-Uso)
-5. [https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/wiki/Escenarios-de-Calidad]
+5. [Escenarios de Calidad]
 
 ---
 
