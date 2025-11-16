@@ -6,7 +6,7 @@
 
 Muestra el sistema como caja negra y sus interacciones con actores externos.
 
-![Diagrama de Contexto](../docs/diagramas/05-diagrama-contexto.png)
+![Diagrama de Contexto](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/Diagrama-Contexto.png)
 
 ---
 
@@ -14,7 +14,7 @@ Muestra el sistema como caja negra y sus interacciones con actores externos.
 
 Arquitectura en 3 capas del sistema.
 
-![Diagrama de Componentes](../docs/diagramas/01-diagrama-arquitectura-componentes.png)
+![Diagrama de Componentes](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/%20Diagrama-Arquitectura-Componentes.png)
 
 ---
 
@@ -30,7 +30,7 @@ Modelo de clases con herencia y polimorfismo.
 
 Casos de uso por actor con relaciones include/extend.
 
-![Casos de Uso](../docs/diagramas/03-diagrama-casos-uso.png)
+![Casos de Uso](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/CASOS%20DE%20USO%20.png)
 
 ---
 
@@ -38,10 +38,10 @@ Casos de uso por actor con relaciones include/extend.
 
 Arquitectura física del sistema.
 
-![Diagrama de Despliegue](../docs/diagramas/06-diagrama-despliegue.png)
+![Diagrama de Despliegue](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/Diagrama-Despliegue.png)
 
 ---
 
 ## Diagrama de Secuencia: Agendar Cita
 
-![Secuencia Agendar Cita](../docs/diagramas/04-diagrama-secuencia-agendar.png)
+![Secuencia Agendar Cita](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/Diagrama%20de%20Secuencia%20-%20Agendar%20Cita.png)
