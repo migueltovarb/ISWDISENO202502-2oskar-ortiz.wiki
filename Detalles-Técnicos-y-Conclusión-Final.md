@@ -111,5 +111,5 @@ Equipo de Ingeniería de Software – *Universidad Cooperativa de Colombia*
 **Desarrollador principal:** Oskar Ortiz  
 **Campus:** Pasto  
 **Versión:** 1.0  
-**Fecha de finalización:** Octubre de 2025
+**Fecha de finalización:** Noviembre de 2025
 
