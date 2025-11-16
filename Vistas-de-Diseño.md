@@ -22,7 +22,7 @@ Arquitectura en 3 capas del sistema.
 
 Modelo de clases con herencia y polimorfismo.
 
-![Diagrama de Clases](../docs/diagramas/02-diagrama-clases-completo.png)
+![Diagrama de Clases](https://github.com/migueltovarb/ISWDISENO202502-2oskar-ortiz/blob/main/docs/visual_paradigm/diagrama_clases_MediCitas_v1.0.png%20.png)
 
 ---
 
