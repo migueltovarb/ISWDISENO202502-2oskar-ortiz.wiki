@@ -27,7 +27,6 @@ Esta estructura permite mantener un código limpio, escalable y reutilizable, id
 |-------------|--------------------------|--------------|
 | **Lenguaje principal** | Java 17+ | Lenguaje orientado a objetos utilizado para la lógica del sistema. |
 | **Framework Backend** | Spring Boot | Facilita la creación de servicios REST y la gestión de dependencias. |
-| **Framework Frontend** | JavaFX | Implementa una interfaz visual moderna e intuitiva para el usuario. |
 | **Base de datos** | MongoDB | Almacena la información de usuarios, médicos, pacientes y citas. |
 | **ORM / Conexión** | Spring Data MongoDB | Permite mapear clases Java con documentos de MongoDB. |
 | **API REST** | Spring Boot (RESTful) | Comunicación entre el backend y la interfaz de usuario. |
@@ -70,7 +69,6 @@ Estas integraciones aseguran una comunicación fluida entre las capas del sistem
 - Gestión de horarios y disponibilidad de los médicos.  
 - Historial de citas médicas.  
 - Notificaciones automáticas por correo o sistema.  
-- Interfaz intuitiva y adaptable a distintos perfiles de usuario.  
 
 ---
 
