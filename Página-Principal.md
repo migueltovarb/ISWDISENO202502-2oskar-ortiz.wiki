@@ -30,7 +30,6 @@ El sistema abarca las siguientes funcionalidades:
 ---
 
 ## Tecnologías Propuestas
-- **Frontend:** HTML, CSS, JavaScript  
 - **Backend:** Java 17 (Spring Boot Framework)  
 - **Dependencias** Maven
 - **Servidor embebido** Tomcat
